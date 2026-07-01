@@ -1,0 +1,6 @@
+{
+  "name": "Swojskie Wyroby",
+  "description": "Tradycyjne polskie wędliny, szynki i kiełbasy wędzarnicze w Nottingham, Wielka Brytania.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
