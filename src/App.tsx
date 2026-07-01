@@ -368,10 +368,6 @@ export default function App() {
                     referrerPolicy="no-referrer"
                     className="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
                   />
-                  <div className="absolute bottom-4 left-4 z-20">
-                    <span className="text-[10px] tracking-wider text-brand-accent font-bold uppercase">Tradycyjny smak</span>
-                    <h3 className="text-white text-lg font-bold font-display">Szynka Staropolska</h3>
-                  </div>
                 </div>
 
                 {/* Second floating image */}
@@ -727,52 +723,15 @@ export default function App() {
               initial={{ scale: 0.95, y: 15 }}
               animate={{ scale: 1, y: 0 }}
               exit={{ scale: 0.95, y: 15 }}
-              className="max-w-4xl w-full bg-brand-primary border border-brand-secondary/40 rounded-sm overflow-hidden shadow-2xl relative"
+              className="max-w-4xl max-h-[85vh] overflow-hidden shadow-2xl relative flex items-center justify-center"
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="grid md:grid-cols-12">
-                
-                {/* Image Section */}
-                <div className="md:col-span-8 bg-black/40 flex items-center justify-center min-h-[300px] max-h-[70vh]">
-                  <img
-                    src={GALLERY_IMAGES[lightboxIndex].url}
-                    alt={GALLERY_IMAGES[lightboxIndex].title}
-                    referrerPolicy="no-referrer"
-                    className="w-full h-full object-contain max-h-[70vh]"
-                  />
-                </div>
-
-                {/* Details Section */}
-                <div className="md:col-span-4 p-8 flex flex-col justify-between bg-brand-primary text-white border-t md:border-t-0 md:border-l border-brand-secondary/30">
-                  <div>
-                    <span className="text-[10px] tracking-widest text-brand-accent font-bold uppercase block mb-2">
-                      {GALLERY_IMAGES[lightboxIndex].category}
-                    </span>
-                    <h3 className="font-display text-2xl font-bold text-white mb-4">
-                      {GALLERY_IMAGES[lightboxIndex].title}
-                    </h3>
-                    <div className="w-10 h-0.5 bg-brand-accent mb-6" />
-                    <p className="text-brand-cream/80 text-sm font-light leading-relaxed">
-                      {GALLERY_IMAGES[lightboxIndex].description}
-                    </p>
-                  </div>
-
-                  <div className="pt-8 border-t border-brand-secondary/40 mt-8 flex flex-col gap-4">
-                    <div className="text-xs text-brand-cream/60">
-                      Zainteresowany tym wyrobem? Skontaktuj się z nami bezpośrednio, podając nazwę produktu.
-                    </div>
-                    
-                    <a
-                      href={`tel:+447446889649`}
-                      className="inline-flex items-center justify-center gap-2 bg-brand-accent hover:bg-brand-accent/90 text-brand-primary text-sm font-bold py-3 px-4 rounded-sm transition-colors"
-                    >
-                      <Phone className="w-4 h-4 text-brand-primary" />
-                      <span>Zadzwoń teraz</span>
-                    </a>
-                  </div>
-                </div>
-
-              </div>
+              <img
+                src={GALLERY_IMAGES[lightboxIndex].url}
+                alt=""
+                referrerPolicy="no-referrer"
+                className="max-w-full max-h-[85vh] object-contain rounded-sm border border-brand-cream/20"
+              />
             </motion.div>
 
             {/* Nav Right */}
